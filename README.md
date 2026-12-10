@@ -104,7 +104,7 @@ uv run streamlit run app/dashboard.py
 - [`docs/data_report.md`](docs/data_report.md): data quality report with the numbers of the run
 - [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb): exploratory analysis on the dev file; figures in `reports/figures/`
 - [`docs/forecast_contract.md`](docs/forecast_contract.md): format of the forecast files for the dashboard
-- - [`app/dashboard.py`](app/dashboard.py): Streamlit dashboard
+- [`app/dashboard.py`](app/dashboard.py): Streamlit dashboard
 
 ## Licence
 
