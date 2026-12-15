@@ -6,7 +6,7 @@ PedalPulse – Day-ahead forecasting of hourly Citi Bike demand per station in N
 Setup (needs [uv](https://docs.astral.sh/uv/) and, for the download, the GitHub CLI `gh`):
 
 ```bash
-git clone https://github.com/0Asena0/PDS_Group19_PedalPulse.git && cd PDS_Group19_PedalPulse
+git clone https://github.com/BenjiAvH/PDS_Group19_PedalPulse.git && cd PDS_Group19_PedalPulse
 uv sync
 gh release download data-v2 --dir data/release
 ```
